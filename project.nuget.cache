@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "IASYQE8UyLo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Georg\\source\\repos\\UnityMessage\\UnityMessage\\UnityMessage.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Georg\\.nuget\\packages\\desktop.robot\\1.5.0\\desktop.robot.1.5.0.nupkg.sha512",
+    "C:\\Users\\Georg\\.nuget\\packages\\microsoft.web.webview2\\1.0.2739.15\\microsoft.web.webview2.1.0.2739.15.nupkg.sha512",
+    "C:\\Users\\Georg\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "C:\\Users\\Georg\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\Georg\\.nuget\\packages\\system.drawing.common\\6.0.0\\system.drawing.common.6.0.0.nupkg.sha512",
+    "C:\\Users\\Georg\\.nuget\\packages\\system.reactive\\5.0.0\\system.reactive.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
